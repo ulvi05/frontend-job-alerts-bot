@@ -33,13 +33,14 @@
   "hellojob.az:departamentinin-front-end-proqramlasdirma-funksional-sahesinin-mutexessisi-4092385339": 1797338641626,
   "x:departamentininfrontendproqramlasdirmafunksionalsahesininmutexessisi|pashabank": 1797338641626,
   "jobsearch.az:158590": 1797447475972,
-  "x:frontendproqramlasdirmafunksionalsahesininmutexessisi|pashabank": 1797447475972
+  "x:frontendproqramlasdirmafunksionalsahesininmutexessisi|pashabank": 1797447475972,
+  "hellojob.az:front-end-proqramlasdirma-funksional-sahesinin-mutexessisi-2800872585": 1797721542409
  },
  "errors": {
-  "jobsearch.az": 0,
-  "boss.az": 19,
+  "jobsearch.az": 1,
+  "boss.az": 20,
   "hellojob.az": 0,
-  "smartjob.az": 49,
+  "smartjob.az": 50,
   "busy.az": 0,
   "cyberjob.az": 0,
   "glorri.az": 0
